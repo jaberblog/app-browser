@@ -13,19 +13,17 @@
     "electron": "^30.0.0",
     "electron-builder": "^24.13.3"
   },
-  "build": {
-    "appId": "com.directwebview.browser",
-    "productName": "DirectBrowser",
-    "win": {
-      "target": [
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        }
-      ]
-    },
+ "build": {
+  "appId": "com.example.directbrowser",
+  "productName": "DirectBrowser",
+  "win": {
+    "target": "nsis"
+  },
+  "publish": {
+    "provider": "generic",
+    "publishAutoUpdate": false
+  }
+}
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
